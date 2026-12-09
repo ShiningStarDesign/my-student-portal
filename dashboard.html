@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="CSS/dashboard.css">
+  <title>Student Dashboard — My Student Portal</title>
+</head>
+<body>
+  <main class="dashboard-wrapper">
+    <section class="dashboard-card">
+      <header class="dashboard-header">
+        <div>
+          <span class="portal-tag">My Student Portal</span>
+          <h1 id="welcomeMessage">Connection successful! Welcome</h1>
+        </div>
+        <div class="header-actions">
+          <span id="studentSectorBadge" class="sector-badge">Sector</span>
+          <button type="button" id="logoutBtn" class="logout-btn">Disconnect</button>
+        </div>
+      </header>
+
+      <div class="dashboard-grid">
+        <div class="glass-panel">
+          <h2>Student Information</h2>
+          <ul class="info-list">
+            <li><span>Name</span> <strong id="studentName">—</strong></li>
+            <li><span>Nickname</span> <strong id="studentNickname">—</strong></li>
+            <li><span>Email</span> <strong id="studentEmail">—</strong></li>
+            <li><span>Age</span> <strong id="studentAge">—</strong></li>
+            <li><span>Sector / Pole</span> <strong id="studentSector">—</strong></li>
+          </ul>
+        </div>
+
+        <div class="glass-panel status-panel">
+          <h2>Account Status</h2>
+          <p class="status-pill"><span class="dot"></span> Active Session</p>
+          <p class="status-note">
+            You are currently signed in to your academic workspace. Use the button at the top right when you want to log out.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="JS/data.js"></script>
+  <script src="JS/dashboard.js"></script>
+</body>
+</html>

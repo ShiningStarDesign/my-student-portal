@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION</title>
+    <link rel="stylesheet" href="CSS/styleINS.css">
+</head>
+<body>
+    <main class="login-wrapper">
+        <div class="login-card">
+            <h1 class="portal-title">REGISTRATION</h1>
+            <h2 class="login-heading">Create an Account</h2>
+
+            <form id="RegistrationForm">
+                <div class="form-group">
+                    <label for="Name">Name</label>
+                    <input type="text" id="Name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="Nickname">Nickname</label>
+                    <input type="text" id="Nickname" placeholder="Enter your nickname" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="Age">Age</label>
+                    <input type="text" id="Age" placeholder="Enter your age" required> 
+                </div>
+
+                <div class="form-group">
+                    <label for="sector">Sector</label>
+                    <input type="text" id="sectorInput" placeholder="Enter your sector" required>
+                    <select id="sectorPole" name="sectorPole" placeholder="Select your pole" required>
+                        <option value="">Select your pole</option>
+                        <option value="Science">Computer Science(SC)</option>
+                        <option value="Maths">Mathematics(MATH)</option>
+                        <option value="Management"> Management</option>
+                        <option value="Communication"> Communication</option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Username / Email  </label>
+                    <input type="email" id="email" placeholder="try-me@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Confirm Password</label>
+                    <input type="password" id="ConfirmPassword" placeholder="••••••••" required>
+                </div>
+
+                <p id="ErrorMessage"></p>
+
+                <button type="submit" class="btn-login">Register</button>
+            </form>
+
+
+           
+        </div>
+    </main>
+    <div id="toast-container" aria-live="polite"></div>
+
+    <script src="JS/data.js"></script>
+    <script src="JS/registration.js"></script>
+    <script src="JS/connection.js"></script>
+    <script src="JS/dashboard.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+
